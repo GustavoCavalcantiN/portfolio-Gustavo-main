@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gustavo Cavalcanti • Front-End em formação</title>
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+</head>
+<body>
+
+  <!-- FUNDO DE PONTOS -->
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <div class="profile-card">
+
+        <div class="avatar-big">
+          <div class="avatar-ring">
+            <img
+              src="assets/img/foto-gustavo.png"
+              alt="Foto de Gustavo Cavalcanti"
+              id="avatar-img"
+              onerror="this.style.display='none';
+                       document.getElementById('avatar-fallback').style.display='flex';"
+            />
+            <div id="avatar-fallback" class="avatar-fallback">GC</div>
+          </div>
+        </div>
+
+        <h1 class="name">Gustavo Cavalcanti</h1>
+        <p class="role">Estudante de Front End</p>
+
+        <div class="badge-line">
+          <span class="badge">
+            <span class="dot"></span>
+            Iniciando no Front End
+          </span>
+        </div>
+
+        <div class="info-list">
+          <div class="info-item">
+            <i class="fas fa-location-dot"></i>
+            <span>Recife · Brasil</span>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Ciência da Computação</span>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-code"></i>
+            <span>HTML · CSS · JavaScript</span>
+          </div>
+        </div>
+
+        
+        <div class="profile-pages">
+          <a href="sobre.html" class="btn btn-outline" style="font-size:0.78rem;">
+            <i class="fas fa-user"></i> Sobre mim
+          </a>
+          <a href="blog.html" class="btn btn-outline" style="font-size:0.78rem;">
+            <i class="fas fa-book-open"></i> Blog
+          </a>
+        </div>
+
+        <div class="profile-social">
+          <a href="https://github.com/GustavoCavalcantiN" target="_blank" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/gustavo-cavalcanti-046b723b4" target="_blank" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="mailto:contato.gcneves@gmail.com" aria-label="E-mail">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <nav class="side-nav">
+        <button class="nav-link active" data-target="#about">Sobre</button>
+        <button class="nav-link" data-target="#skills">Stack</button>
+        <button class="nav-link" data-target="#projects">Projetos</button>
+        <button class="nav-link" data-target="#contact">Contato</button>
+      </nav>
+    </aside>
+
+    <main class="content">
+
+      <section id="about" class="section">
+        <header class="section-header">
+          <span class="section-tag">01 · Sobre</span>
+          <h2>Quem é Gustavo?</h2>
+        </header>
+        <div class="section-body">
+          <p>
+            Sou estudante de <strong>Ciência da Computação</strong> começando
+            pelo <strong>Front End</strong>. Hoje meu foco é entender como transformar
+            interfaces em algo claro, agradável e funcional usando HTML, CSS e JavaScript.
+          </p>
+          <p>
+            Gosto de pensar em cada tela como um pequeno sistema: onde o usuário clica,
+            como ele entende o que fazer e quais detalhes visuais ajudam (ou atrapalham)
+            na navegação.
+          </p>
+          <p>
+            Meu plano é dominar o básico de front end, criar pequenos projetos e, depois,
+            ir conectando isso com APIs e back end, construindo uma visão completa do produto.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <header class="section-header">
+          <span class="section-tag">02 · Stack</span>
+          <h2>O que estudo agora</h2>
+        </header>
+        <div class="section-body">
+          <div class="stack-grid">
+            <article class="stack-card">
+              <h3>Base de Front End</h3>
+              <ul>
+                <li>HTML semântico</li>
+                <li>CSS (layout, cores, tipografia)</li>
+                <li>Responsividade (flex, grid)</li>
+              </ul>
+            </article>
+            <article class="stack-card">
+              <h3>JavaScript</h3>
+              <ul>
+                <li>Lógica com JavaScript</li>
+                <li>Eventos e DOM</li>
+                <li>Manipulação básica de APIs</li>
+              </ul>
+            </article>
+            <article class="stack-card">
+              <h3>Ferramentas</h3>
+              <ul>
+                <li>Git & GitHub</li>
+                <li>VS Code</li>
+                <li>Navegador (DevTools)</li>
+              </ul>
+            </article>
+            <article class="stack-card">
+              <h3>Próximos passos</h3>
+              <ul>
+                <li>Frameworks (React ou similar)</li>
+                <li>Componentização</li>
+                <li>Integração com APIs reais</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <header class="section-header">
+          <span class="section-tag">03 · Projetos</span>
+          <h2>Projetos</h2>
+        </header>
+        <div class="section-body">
+          <div class="construction">
+            <span class="construction-label">
+              <i class="fas fa-hammer"></i> Em construção
+            </span>
+            <p>
+              Os projetos de front end ainda estão sendo montados.
+              Assim que as primeiras páginas e interfaces estiverem prontas,
+              elas aparecem aqui com links e código.
+            </p>
+            <p class="hint">
+              A ideia é começar com landing pages simples, componentes
+              reaproveitáveis e pequenas interações em JavaScript.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <header class="section-header">
+          <span class="section-tag">04 · Contato</span>
+          <h2>Fale comigo</h2>
+        </header>
+        <div class="section-body contact-grid">
+
+          <div class="contact-info">
+            <p>
+              Quer dar um feedback, sugerir algo para estudar ou só
+              trocar uma ideia sobre Front End? Me manda uma mensagem.
+            </p>
+            <ul>
+              <li><i class="fas fa-envelope"></i><a href="mailto:contato.gcneves@gmail.com">contato.gcneves@gmail.com</a></li>
+              <li><i class="fab fa-linkedin"></i><a href="https://www.linkedin.com/in/gustavo-cavalcanti-046b723b4" target="_blank">LinkedIn</a></li>
+              <li><i class="fab fa-github"></i><a href="https://github.com/GustavoCavalcantiN" target="_blank">GitHub</a></li>
+            </ul>
+          </div>
+
+          <form id="contact-form" class="contact-form"
+                action="https://formsubmit.co/contato.gcneves@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Contato pelo portfólio · Gustavo Cavalcanti" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+
+            <div class="field">
+              <label for="name">Nome</label>
+              <input type="text" id="name" name="name" placeholder="Seu nome" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+            </div>
+            <div class="field">
+              <label for="subject">Assunto</label>
+              <input type="text" id="subject" name="subject" placeholder="Sobre o que quer falar?" required />
+            </div>
+            <div class="field">
+              <label for="message">Mensagem</label>
+              <textarea id="message" name="message" rows="4" placeholder="Sua mensagem..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span id="btn-text"><i class="fas fa-paper-plane"></i> Enviar</span>
+              <span id="btn-loading" style="display:none;">
+                <i class="fas fa-spinner fa-spin"></i> Enviando...
+              </span>
+            </button>
+            <p class="form-feedback" id="form-feedback"></p>
+          </form>
+
+        </div>
+      </section>
+
+      <footer class="footer">
+        © <span id="year"></span> Gustavo Cavalcanti · Front-End em construção.
+      </footer>
+
+    </main>
+  </div>
+
+  <button class="scroll-top" id="scroll-top" aria-label="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

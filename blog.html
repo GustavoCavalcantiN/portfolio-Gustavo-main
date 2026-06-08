@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gustavo Cavalcanti • Blog</title>
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/blog.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- HEADER -->
+  <header class="page-header">
+    <div class="page-header-inner">
+      <a href="index.html" class="back-link">
+        <i class="fas fa-arrow-left"></i> Voltar ao portfólio
+      </a>
+      <span class="page-header-title">Blog · Aprendizado</span>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- HERO -->
+    <section class="page-hero">
+      <span class="section-tag">Diário de bordo</span>
+      <h1>O que estou aprendendo</h1>
+      <p>
+        Registro do que estou estudando, dificuldades que encontrei
+        e como resolvi. Não é tutorial — é diário de quem está
+        aprendendo do zero.
+      </p>
+    </section>
+
+    <!-- POSTS -->
+    <div class="posts-grid">
+
+      <article class="post-card">
+        <div class="post-meta">
+          <span class="post-tag">CSS</span>
+          <span class="post-date">Maio 2025</span>
+        </div>
+        <h2>Flexbox vs Grid: quando usar cada um</h2>
+        <p>
+          Passei semanas confundindo os dois. Hoje finalmente entendi:
+          Flexbox é para uma direção, Grid é para duas. Simples assim —
+          mas demorou pra cair a ficha.
+        </p>
+        <div class="post-footer">
+          <span class="post-read">
+            <i class="fas fa-clock"></i> 3 min
+          </span>
+          <span class="post-wip">
+            <i class="fas fa-pen"></i> Em andamento
+          </span>
+        </div>
+      </article>
+
+      <article class="post-card">
+        <div class="post-meta">
+          <span class="post-tag">JavaScript</span>
+          <span class="post-date">Abril 2025</span>
+        </div>
+        <h2>Event Listeners: o momento em que o JS começou a fazer sentido</h2>
+        <p>
+          Quando consegui fazer um botão mudar a cor de um elemento pela
+          primeira vez usando <code>addEventListener</code>, entendi o
+          que é manipulação de DOM na prática.
+        </p>
+        <div class="post-footer">
+          <span class="post-read">
+            <i class="fas fa-clock"></i> 5 min
+          </span>
+          <span class="post-wip">
+            <i class="fas fa-pen"></i> Em andamento
+          </span>
+        </div>
+      </article>
+
+      <article class="post-card">
+        <div class="post-meta">
+          <span class="post-tag">Git</span>
+          <span class="post-date">Março 2025</span>
+        </div>
+        <h2>Meu primeiro commit — e o erro que quase me fez desistir</h2>
+        <p>
+          Configurei o Git pela primeira vez, errei o branch, fiz push
+          no lugar errado e aprendi mais sobre controle de versão em
+          uma tarde do que em semanas lendo sobre isso.
+        </p>
+        <div class="post-footer">
+          <span class="post-read">
+            <i class="fas fa-clock"></i> 4 min
+          </span>
+          <span class="post-wip">
+            <i class="fas fa-pen"></i> Em andamento
+          </span>
+        </div>
+      </article>
+
+      <article class="post-card post-card--locked">
+        <div class="post-meta">
+          <span class="post-tag">React</span>
+          <span class="post-date">Em breve</span>
+        </div>
+        <h2>Primeiros passos com React</h2>
+        <p>
+          Ainda não cheguei aqui. Esse post vai existir quando eu
+          finalmente começar a estudar componentes de verdade.
+        </p>
+        <div class="post-footer">
+          <span class="post-locked">
+            <i class="fas fa-lock"></i> Não desbloqueado ainda
+          </span>
+        </div>
+      </article>
+
+      <article class="post-card post-card--locked">
+        <div class="post-meta">
+          <span class="post-tag">API</span>
+          <span class="post-date">Em breve</span>
+        </div>
+        <h2>Consumindo minha primeira API pública</h2>
+        <p>
+          Vai rolar quando eu tiver base suficiente de JavaScript para
+          entender fetch, async e await sem olhar a documentação a cada linha.
+        </p>
+        <div class="post-footer">
+          <span class="post-locked">
+            <i class="fas fa-lock"></i> Não desbloqueado ainda
+          </span>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- LINHA DO TEMPO -->
+    <section class="timeline-section">
+      <h2 class="timeline-title">Linha do tempo</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Fev 2025</span>
+            <h3>Primeiro contato com HTML</h3>
+            <p>Criou a primeira página com título, parágrafo e link.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Mar 2025</span>
+            <h3>CSS e o primeiro layout</h3>
+            <p>Descobriu Flexbox e parou de usar tabelas para tudo.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Abr 2025</span>
+            <h3>JavaScript — lógica no navegador</h3>
+            <p>Começou com variáveis, funções e manipulação do DOM.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item timeline-item--future">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Em breve</span>
+            <h3>Primeiro projeto real</h3>
+            <p>Uma página completa, do zero, sem tutorial.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      © <span id="year"></span> Gustavo Cavalcanti · Aprendendo em público.
+    </footer>
+
+  </div>
+
+  <script src="script.js" type="module"></script>
+  <script>
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

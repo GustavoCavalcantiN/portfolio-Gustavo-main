@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gustavo Cavalcanti • Sobre mim</title>
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/sobre.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- HEADER -->
+  <header class="page-header">
+    <div class="page-header-inner">
+      <a href="index.html" class="back-link">
+        <i class="fas fa-arrow-left"></i> Voltar ao portfólio
+      </a>
+      <span class="page-header-title">Sobre mim</span>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- APRESENTAÇÃO -->
+    <section class="sobre-hero">
+      <div class="sobre-avatar">
+        <div class="avatar-ring">
+          <img
+            src="assets/img/foto-gustavo.png"
+            alt="Foto de Gustavo Cavalcanti"
+            id="avatar-img"
+            onerror="this.style.display='none';
+                     document.getElementById('avatar-fallback').style.display='flex';"
+          />
+          <div id="avatar-fallback" class="avatar-fallback">GC</div>
+        </div>
+      </div>
+      <div class="sobre-intro">
+        <h1>Gustavo Cavalcanti</h1>
+        <p class="sobre-role">Estudante de Ciência da Computação · Front End</p>
+        <p class="sobre-bio">
+          Tenho <strong>18 anos</strong>, sou de Recife e estou no começo da minha jornada
+          no desenvolvimento. Escolhi começar pelo front end porque é onde o código
+          encontra o usuário — e isso me parece o lugar mais interessante para aprender.
+        </p>
+      </div>
+    </section>
+
+    <!-- DUAS COLUNAS -->
+    <div class="sobre-grid">
+
+      <!-- COLUNA: QUEM SOU -->
+      <div class="sobre-bloco">
+        <h2><span class="section-tag-inline">01</span> Quem sou fora do código</h2>
+        <p>
+          Gosto de entender como as coisas funcionam — tanto em software quanto
+          no mundo real. Antes de entrar na computação, passava mais tempo
+          desmontando eletrônicos do que montando.
+        </p>
+        <p>
+          Tenho interesse por design, mas não o tipo que só pensa em estética:
+          o tipo que pensa em <em>por que</em> o usuário vai clicar aqui e não ali.
+        </p>
+        <p>
+          Também gosto de jogos — principalmente os que têm sistemas complexos
+          por baixo de uma interface simples. É basicamente o que quero fazer
+          como dev.
+        </p>
+      </div>
+
+      <!-- COLUNA: POR QUE FRONT END -->
+      <div class="sobre-bloco">
+        <h2><span class="section-tag-inline">02</span> Por que Front End</h2>
+        <p>
+          Quando vi um botão mudar o comportamento de uma página pela primeira vez,
+          entendi que queria ficar aqui. O feedback é imediato: você escreve
+          o código e vê o resultado na tela em segundos.
+        </p>
+        <p>
+          Mas não é só isso. O front end exige que você pense em pessoas:
+          tamanho de fonte, contraste de cor, hierarquia de informação.
+          Isso é mais difícil do que parece — e é exatamente por isso que é interessante.
+        </p>
+      </div>
+
+      <!-- COLUNA: ROTINA -->
+      <div class="sobre-bloco">
+        <h2><span class="section-tag-inline">03</span> Como estudo</h2>
+        <ul class="sobre-list">
+          <li><i class="fas fa-check"></i> 1 conceito por vez — sem pular etapas</li>
+          <li><i class="fas fa-check"></i> Código na mão antes de assistir solução</li>
+          <li><i class="fas fa-check"></i> Anoto o que não entendi e volto depois</li>
+          <li><i class="fas fa-check"></i> Uso projetos pequenos para fixar teoria</li>
+          <li><i class="fas fa-check"></i> Prefiro entender o erro a só consertar</li>
+        </ul>
+      </div>
+
+      <!-- COLUNA: FORA DO PC -->
+      <div class="sobre-bloco">
+        <h2><span class="section-tag-inline">04</span> Fora do PC</h2>
+        <ul class="sobre-list">
+          <li><i class="fas fa-music"></i> Música no fundo sempre</li>
+          <li><i class="fas fa-gamepad"></i> Jogos com sistemas complexos</li>
+          <li><i class="fas fa-book"></i> Lendo sobre design e UX</li>
+          <li><i class="fas fa-coffee"></i> Café obrigatório pra qualquer coisa</li>
+          <li><i class="fas fa-map-marker-alt"></i> Recife, Brasil</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- OBJETIVOS -->
+    <section class="objetivos-section">
+      <h2 class="objetivos-title">Onde quero chegar</h2>
+      <div class="objetivos-grid">
+
+        <div class="objetivo-card objetivo-card--done">
+          <i class="fas fa-check-circle"></i>
+          <h3>HTML & CSS sólido</h3>
+          <p>Estrutura semântica e layout responsivo sem consultar o Google a cada linha.</p>
+        </div>
+
+        <div class="objetivo-card objetivo-card--active">
+          <span class="card-spinner" aria-hidden="true"></span>
+          <h3>JavaScript real</h3>
+          <p>DOM, eventos, fetch e lógica de verdade — não só copiar snippets.</p>
+        </div>
+
+        <div class="objetivo-card">
+          <i class="fas fa-circle"></i>
+          <h3>Primeiro projeto do zero</h3>
+          <p>Uma aplicação completa que eu consiga explicar cada linha sem enrolar.</p>
+        </div>
+
+        <div class="objetivo-card">
+          <i class="fas fa-circle"></i>
+          <h3>Framework (React)</h3>
+          <p>Componentização e estado — quando a base estiver sólida o suficiente.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      © <span id="year2"></span> Gustavo Cavalcanti ·
+      <a href="/index.html">Voltar ao portfólio</a>
+    </footer>
+
+  </div>
+
+  <script src="/script.js" type="module"></script>
+  <script>
+    const y = document.getElementById('year2');
+    if (y) y.textContent = new Date().getFullYear();
+
+    const avatarImg      = document.getElementById('avatar-img');
+    const avatarFallback = document.getElementById('avatar-fallback');
+    if (avatarImg) {
+      avatarImg.addEventListener('error', () => {
+        avatarImg.style.display = 'none';
+        if (avatarFallback) avatarFallback.style.display = 'flex';
+      });
+      if (avatarImg.complete && avatarImg.naturalWidth === 0) {
+        avatarImg.dispatchEvent(new Event('error'));
+      }
+    }
+  </script>
+</body>
+</html>

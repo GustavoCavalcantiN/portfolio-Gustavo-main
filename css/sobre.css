@@ -1,0 +1,277 @@
+/* ================================
+   HEADER
+================================ */
+.page-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(7, 3, 18, 0.92);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.page-header-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+.back-link:hover { color: var(--primary); }
+
+.page-header-title {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--primary);
+}
+
+/* ================================
+   LAYOUT GERAL
+================================ */
+.page-layout {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 36px 20px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+/* ================================
+   HERO
+================================ */
+.sobre-hero {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.sobre-avatar .avatar-ring {
+  width: 130px;
+  height: 130px;
+  flex-shrink: 0;
+}
+
+.sobre-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sobre-intro h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.sobre-role {
+  font-size: 0.9rem;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.sobre-bio {
+  font-size: 0.96rem;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+/* ================================
+   GRID DE BLOCOS
+================================ */
+.sobre-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.sobre-bloco {
+  background: rgba(15, 7, 23, 0.95);
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sobre-bloco h2 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+}
+
+.section-tag-inline {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--primary);
+  background: var(--primary-soft);
+  padding: 2px 8px;
+  border-radius: 6px;
+  animation: none !important;
+}
+
+.sobre-bloco p {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* ================================
+   LISTA
+================================ */
+.sobre-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.sobre-list li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.sobre-list i {
+  color: var(--primary);
+  width: 14px;
+  height: 14px;
+  text-align: center;
+  flex-shrink: 0;
+  animation: none !important;
+  transform: none !important;
+}
+
+/* ================================
+   OBJETIVOS
+================================ */
+.objetivos-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.objetivos-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.objetivos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.objetivo-card {
+  background: rgba(15, 7, 23, 0.95);
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* CORREÇÃO PRINCIPAL DO ÍCONE:
+   Todo ícone dentro de objetivo-card
+   fica estático por padrão */
+.objetivo-card i {
+  font-size: 1.1rem;
+  color: var(--muted);
+  display: block;
+  width: 1.1rem;
+  height: 1.1rem;
+  line-height: 1;
+  animation: none !important;
+  transform: none !important;
+}
+
+.objetivo-card--done i  { color: #34d399; }
+.objetivo-card--active i { color: var(--primary); }
+
+/* SPINNER DO CARD ATIVO:
+   substituímos o fa-spin por um
+   anel customizado que gira no eixo certo */
+.objetivo-card--active .card-spinner {
+  display: block;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2.5px solid rgba(249, 115, 115, 0.25);
+  border-top-color: #f97373;
+  animation: card-spin 0.9s linear infinite !important;
+  transform-origin: 50% 50% !important;
+  box-sizing: border-box;
+}
+
+@keyframes card-spin {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.objetivo-card h3 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.objetivo-card p {
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.objetivo-card--done   { border-color: rgba(52, 211, 153, 0.3); }
+.objetivo-card--active { border-color: rgba(248, 113, 113, 0.4); }
+
+/* ================================
+   FOOTER
+================================ */
+.page-footer {
+  font-size: 0.82rem;
+  color: var(--muted);
+  text-align: center;
+  padding-top: 10px;
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.page-footer a {
+  color: var(--primary);
+  text-decoration: none;
+}
+.page-footer a:hover { text-decoration: underline; }
+
+/* ================================
+   RESPONSIVO
+================================ */
+@media (max-width: 760px) {
+  .sobre-hero     { flex-direction: column; align-items: flex-start; }
+  .sobre-grid     { grid-template-columns: 1fr; }
+  .objetivos-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 480px) {
+  .objetivos-grid  { grid-template-columns: 1fr; }
+  .sobre-intro h1  { font-size: 1.4rem; }
+}
